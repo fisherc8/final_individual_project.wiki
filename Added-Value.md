@@ -1,1 +1,7 @@
-..
+Stadio has, to a certain degree of accuracy, successfully provided a way of measuring heights from a remote control in the palm of your hand. You could stand in one spot in the center of your room and take a thousand different measurements, without ever moving a step. And **that** is the added value of this project. While I’ve mentioned before that there are industry devices used by civil engineers and architects that implement the same basic principals as Stadio, I don’t believe it’s ever been developed into a smaller, more affordable package such as this. Additionally, by eliminating the tripod required by those devices, this project has brought the technology much closer to becoming a household product.
+
+The only resources used for this project were aimed at helping a user integrate the different electrical components that make up Stadio. Some code that illustrates how to read in the accelerometer values, a data sheet for outputting to a 4 digit 7 segment display, etc. All of the overall logic that combines these elements into a functional “height measuring device” was my work alone. This required me to convert all input serial data to physical quantities, such as distance and degrees. Then give the user the ability to record different measurements, apply the necessary math for calculating the final distance, and outputting the value to the display.
+
+While it was devastatingly challenging at times, and perhaps a bit more work than I originally estimated, I am very pleased with the final result. Not only is it a project I am proud of, but one that I hope to improve on in the future. 
+
+Thanks for checking out Stadio!
