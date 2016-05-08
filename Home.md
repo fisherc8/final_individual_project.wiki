@@ -1,4 +1,4 @@
-![](stadio%20logo.png)
+![](http://i864.photobucket.com/albums/ab205/WhiteTurkey/stadio%20logo_zpsupwcq2tx.png)
 
 ### What is Stadio?
 For centuries now, humans have been stretching out tape measures, marking notches on the sides of their doorframe, and standing on those strange platforms in the doctor’s office with the bar resting on top of your head (_which is a stadiometer by the way_). Well Stadio is trying to find not only an easier way to make distance measurements, but also a more sophisticated method for a digital age. It does this by using implementing a very old trigonometric principal: the law of cosines. That combined with an infrared proximity sensor, accelerometer, and a seriously awesome looking laser and you’ve got a handheld  remote tape measure.
@@ -16,7 +16,7 @@ Studio is designed to do the following:
 ### What Design Principals does Stadio use?
 As mentioned earlier, the underlying concept of Stadio comes from an old trigonometry idea: the law of cosines. 
 
-![](cosines.png)
+![](http://hyperphysics.phy-astr.gsu.edu/hbase/imgmth/lcos.gif)
 
 As long as you have the length of 2 sides of a triangle, and the angle between them, you can calculate the length of the final side using this formula. So when designing the device, it basically comes down to choosing a component for measuring distance and another for measuring angles.
 
@@ -26,13 +26,13 @@ Another consideration that has to be mentioned is in how the user will operate t
 ##### Components
 When choosing the primary sensors, it was once again very important that this device  maintains a low cost and small operating size. With these considerations, I concluded the most appropriate solution would be an infrared proximity sensor and 3 axis accelerometer. The proximity sensor is a Sharp GP2Y0A02YK0F Long Range sensor, purchased off of [SparkFun](https://www.sparkfun.com/products/8958) for $15.00.  To measure the angle, a triple axis accelerometer from [SunFounder’s arduino kit](http://www.sunfounder.com/starterkit/arduino/super-kit-v2-0.html) was implemented. Because the device was purchased as part of a larger kit, it is difficult to determine its exact cost, but a similar device could be purchased off [SparkFun](https://www.sparkfun.com/products/9269) for $15.00.
 
-![](components.jpg "Infrared Proximity and Accelerometer Sensors")
+![](http://i864.photobucket.com/albums/ab205/WhiteTurkey/components_zpsnl6j48ix.jpg)
 
 The other pieces to this puzzle are the aiming technique and user interface. To keep things very clear and simple I’m using a 4-digit 7 segment display module. It provides very bright, bold numbers that make it easy to read, lightweight and very cheap (at only [$1.50](https://www.sparkfun.com/products/11406). For the operator to see what points they have chosen to measure, I purchased a 5 mW Green Laser module ([$15](https://www.sparkfun.com/products/9906)). Not only is it relatively low power and lightweight, but it is also **incredibly** easy to see and makes using the device a pleasure and a convenience. Both of these devices were also purchased from SparkFun (_the best place to get electrical components_).
 
 Overall, including a pushbutton, LED, breadboard, etc., this project only cost me about $48.00, maintaining a total price and weight capacity that meets all of my design goals.
 
-_![](final_bb.png)
+_![](http://i864.photobucket.com/albums/ab205/WhiteTurkey/final_bb_zpsu7y05bb9.png)
 
 ##### Software Resources
 The only major starting points for the software came from [SunFounder’s tutorial page.](http://www.sunfounder.com/learn/Super-Kit-V2-0-for-Arduino/lesson-15-adxl335-super-kit.html) They provided some base code for using the 3 axis accelerometer: reading in serial values and converting those values their equivalent force (in g’s). From this point I used the principals discussed in a [Rutgers College workshop](http://physics.rutgers.edu/~aatish/teach/srr/workshop3.pdf) to convert the force values into the pitch of the device (which is the angle along the x-z axis). Once again, this strategy employs the use of somewhat simplistic geometry and trigonometry.  The key formula is found below:
