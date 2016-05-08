@@ -56,3 +56,7 @@ The 3rd item could be completely eliminated with position tracking on the remote
 
 ### Future goals: where this project could go
 
+If modified further, I would have 2 primary goals: reduce error and improve physical design. The last section explained some areas of improvement for the device’s accuracy. Unless further ground is made on position tracking, the best bet for improving measurements is with better sensors. This brings you into a bit of a controversy though, because one of the goals of this project was to make an **affordable** device, so choosing expensive components could undercut the whole idea of Stadio. But if a balance could be made, then more accurate sensors would be welcomed.
+
+Also, as you can see from the demo video, Stadio is in a rather crude physical shape. A single breadboard acts as the device’s body, with all sorts of exposed wires and resistors popping out from everywhere. On top of that, there’s a rather large Arduino hanging from it’s side, connected to a laptop. If Stadio goes any further beyond this initial build, I would certainly work on a more reasonable, portable design for this device. This could include creating a custom pcb board, 3D printing a body, or choosing smaller components for the infrared proximity sensor or laser.
+
